@@ -1,3 +1,6 @@
+1.21.04.06
+Ajuste e melhorias no código scripts, para facilitar a visualização;
+
 1.21.04.05
 Melhorias nas mensagens de confirma e campos obrigatórios;
 Criação das informações sobre Release;
